@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>guest@portfolio:~</title>
+  <meta name="description" content="Personal website bergaya terminal." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+
+<body>
+  <main class="page">
+    <div class="window">
+
+      <!-- 1. Top bar -->
+      <header class="titlebar">
+        <div class="titlebar__dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <p class="titlebar__title">guest@portfolio:~</p>
+        <span class="titlebar__spacer" aria-hidden="true"></span>
+      </header>
+
+      <div class="screen">
+        <p class="comment" id="last-login"># Last login: Fri Dec  4 09:00:00 on ttys001</p>
+
+        <!-- 2. Hero / whoami -->
+        <section id="whoami" aria-labelledby="whoami-h">
+          <h2 id="whoami-h" class="prompt">
+            <span class="prompt__sym">~$</span>
+            <span class="typed" data-text="whoami"></span><span class="cursor" aria-hidden="true"></span>
+          </h2>
+
+          <div class="hero reveal">
+            <img class="avatar" src="images/avatar.svg" alt="Foto profil Lorem Ipsum" width="144" height="144" />
+            <div>
+              <p class="hero__name">Nabiru</p>
+              <p class="hero__role"><b>Frontend Developer & Game Dev Hobbyist</b></p>
+              <p class="hero__bio">React + Vite frontend developer with a Software Engineering background, 
+                                   now diving into computer networking.
+              </p>
+              <p class="hero__loc comment"># dummy.user &mdash; /dev/null</p>
+            </div>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <!-- 3. Projects / ls -la -->
+        <section id="projects" aria-labelledby="projects-h">
+          <h2 id="projects-h" class="prompt">
+            <span class="prompt__sym">~$</span>
+            <span class="typed" data-text="ls -la /projects"></span>
+          </h2>
+
+          <div class="reveal">
+            <p class="comment" style="margin-top:1rem"># total 4</p>
+
+            <ul class="projects">
+              <li>
+                <article class="project">
+                  <img class="thumb" src="images/project-1.svg" alt="Cuplikan layar proyek lorem-dashboard" width="640" height="360" loading="lazy" />
+                  <div class="project__body">
+                    <p class="project__meta"><span>drwxr-xr-x</span><span>Nov 28 2026</span></p>
+                    <h3 class="project__name">lorem-dashboard/</h3>
+                    <p class="project__desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</p>
+                    <ul class="tags" aria-label="Teknologi">
+                      <li class="tag">React</li><li class="tag">Tailwind</li><li class="tag">REST API</li>
+                    </ul>
+                  </div>
+                </article>
+              </li>
+
+              <li>
+                <article class="project">
+                  <img class="thumb" src="images/project-2.svg" alt="Cuplikan layar proyek ipsum-cli" width="640" height="360" loading="lazy" />
+                  <div class="project__body">
+                    <p class="project__meta"><span>drwxr-xr-x</span><span>Okt 14 2026</span></p>
+                    <h3 class="project__name">ipsum-cli/</h3>
+                    <p class="project__desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
+                    <ul class="tags" aria-label="Teknologi">
+                      <li class="tag">Node.js</li><li class="tag">TypeScript</li>
+                    </ul>
+                  </div>
+                </article>
+              </li>
+
+              <li>
+                <article class="project">
+                  <img class="thumb" src="images/project-3.svg" alt="Cuplikan layar proyek dolor-sensor-hub" width="640" height="360" loading="lazy" />
+                  <div class="project__body">
+                    <p class="project__meta"><span>drwxr-xr-x</span><span>Sep 02 2026</span></p>
+                    <h3 class="project__name">dolor-sensor-hub/</h3>
+                    <p class="project__desc">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
+                    <ul class="tags" aria-label="Teknologi">
+                      <li class="tag">ESP32</li><li class="tag">MQTT</li><li class="tag">C++</li>
+                    </ul>
+                  </div>
+                </article>
+              </li>
+
+              <li>
+                <article class="project">
+                  <img class="thumb" src="images/project-4.svg" alt="Cuplikan layar proyek amet-notes" width="640" height="360" loading="lazy" />
+                  <div class="project__body">
+                    <p class="project__meta"><span>drwxr-xr-x</span><span>Agu 19 2026</span></p>
+                    <h3 class="project__name">amet-notes/</h3>
+                    <p class="project__desc">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia.</p>
+                    <ul class="tags" aria-label="Teknologi">
+                      <li class="tag">Python</li><li class="tag">SQLite</li>
+                    </ul>
+                  </div>
+                </article>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <!-- 4. Contact / cat contact.txt -->
+        <section id="contact" aria-labelledby="contact-h">
+          <h2 id="contact-h" class="prompt">
+            <span class="prompt__sym">~$</span>
+            <span class="typed" data-text="cat contact.txt"></span>
+          </h2>
+
+          <ul class="contact reveal">
+            <li><a class="contact__link" href="https://github.com/nabiru7" target="_blank" rel="noopener noreferrer">
+              <span class="contact__key">github</span><span class="contact__val">github.com/nabiru7</span></a></li>
+            <li><a class="contact__link" href="https://linkedin.com/in/iurie-nabiil" target="_blank" rel="noopener noreferrer">
+              <span class="contact__key">linkedin</span><span class="contact__val">linkedin.com/in/iurie-nabiil</span></a></li>
+            <li><a class="contact__link" href="mailto:hello@example.com">
+              <span class="contact__key">email</span><span class="contact__val">-</span></a></li>
+          </ul>
+        </section>
+
+        <p class="prompt reveal" id="end-prompt" aria-hidden="true"><span class="prompt__sym">~$</span></p>
+      </div>
+    </div>
+
+    <p class="footer">&copy; 2026 Lorem Ipsum. Dibuat dengan HTML dan CSS.</p>
+  </main>
+
+  <script>
+    // 1. Update waktu Last login secara realtime (tiap 1 detik)
+    (function () {
+      var el = document.getElementById('last-login');
+      if (!el) return;
+
+      var days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+      var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+      function renderLoginTime() {
+        var now = new Date();
+        var dayName = days[now.getDay()];
+        var monthName = months[now.getMonth()];
+        var dayNum = now.getDate();
+        var dateSep = dayNum < 10 ? '  ' : ' ';
+        var hours = String(now.getHours()).padStart(2, '0');
+        var minutes = String(now.getMinutes()).padStart(2, '0');
+        var seconds = String(now.getSeconds()).padStart(2, '0');
+
+        el.textContent =
+          '# Last login: ' +
+          dayName + ' ' +
+          monthName +
+          dateSep +
+          dayNum + ' ' +
+          hours + ':' +
+          minutes + ':' +
+          seconds +
+          ' on ttys001';
+      }
+
+      renderLoginTime();
+      setInterval(renderLoginTime, 1000);
+    })();
+
+    // 2. Ketik tiap perintah, lalu munculkan outputnya. Kursor pindah mengikuti.
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var typed = [].slice.call(document.querySelectorAll('.typed'));
+      var cursor = document.querySelector('.cursor');
+      var endPrompt = document.getElementById('end-prompt');
+
+      function finish() {
+        endPrompt.classList.add('on');
+        endPrompt.appendChild(cursor);
+      }
+
+      if (reduce) {
+        document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('on'); });
+        typed.forEach(function (el) { el.textContent = el.dataset.text; });
+        finish();
+        return;
+      }
+
+      typed.forEach(function (el) { el.textContent = ''; });
+
+      function typeOne(el, done) {
+        var text = el.dataset.text, i = 0;
+        el.after(cursor);
+        (function step() {
+          el.textContent = text.slice(0, ++i);
+          if (i < text.length) setTimeout(step, 45 + Math.random() * 35);
+          else setTimeout(done, 250);
+        })();
+      }
+
+      var idx = 0;
+      (function next() {
+        if (idx >= typed.length) { finish(); return; }
+        var el = typed[idx++];
+        typeOne(el, function () {
+          var out = el.closest('section').querySelector('.reveal');
+          if (out) out.classList.add('on');
+          setTimeout(next, 200);
+        });
+      })();
+    })();
+  </script>
+</body>
+</html>
