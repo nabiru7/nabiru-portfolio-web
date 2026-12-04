@@ -1,17 +1,19 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>guest@portfolio:~</title>
-  <meta name="description" content="Personal website bergaya terminal." />
+  <meta name="description" content="Portfolio of Nabiru, a frontend developer (React + Vite) and Computer Engineering student at UPI." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
-
-  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script src="js/main.js" defer></script>
 </head>
 
 <body>
@@ -21,7 +23,7 @@
       <!-- 1. Top bar -->
       <header class="titlebar">
         <div class="titlebar__dots" aria-hidden="true"><span></span><span></span><span></span></div>
-        <p class="titlebar__title">guest@portfolio:~</p>
+        <p class="titlebar__title">nabiru7@portfolio:~</p>
         <span class="titlebar__spacer" aria-hidden="true"></span>
       </header>
 
@@ -36,15 +38,39 @@
           </h2>
 
           <div class="hero reveal">
-            <img class="avatar" src="images/avatar.svg" alt="Foto profil Lorem Ipsum" width="144" height="144" />
+            <img class="avatar" src="images/avatar.png" alt="Photo of Nabiru" width="144" height="144" />
             <div>
               <p class="hero__name">Nabiru</p>
               <p class="hero__role"><b>Frontend Developer & Game Dev Hobbyist</b></p>
-              <p class="hero__bio">React + Vite frontend developer with a Software Engineering background, 
+              <p class="hero__bio">React + Vite frontend developer with a Software Engineering background,
                                    now diving into computer networking.
               </p>
-              <p class="hero__loc comment"># dummy.user &mdash; /dev/null</p>
+              <p class="hero__loc comment"># env: linux-mint · dev-terminal</p>
             </div>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <!-- 3. Stack -->
+        <section id="stack" aria-labelledby="stack-h">
+          <h2 id="stack-h" class="prompt">
+            <span class="prompt__sym">~$</span>
+            <span class="typed" data-text="cat stack.txt"></span>
+          </h2>
+
+          <div class="reveal">
+            <p class="comment" style="margin-top:1rem">[stack]</p>
+            <dl class="stack-list">
+              <dt>web</dt>
+              <dd>React · Vite · JS · Tailwind · Bootstrap</dd>
+              <dt>api/db</dt>
+              <dd>REST API · SQL · Python (basics)</dd>
+              <dt>game</dt>
+              <dd>Godot · GDScript</dd>
+              <dt>network</dt>
+              <dd>Cisco Fundamentals (in progress)</dd>
+            </dl>
           </div>
         </section>
 
@@ -58,18 +84,18 @@
           </h2>
 
           <div class="reveal">
-            <p class="comment" style="margin-top:1rem"># total 4</p>
+            <p class="comment" style="margin-top:1rem"># total 5</p>
 
             <ul class="projects">
               <li>
                 <article class="project">
-                  <img class="thumb" src="images/project-1.svg" alt="Cuplikan layar proyek lorem-dashboard" width="640" height="360" loading="lazy" />
                   <div class="project__body">
-                    <p class="project__meta"><span>drwxr-xr-x</span><span>Nov 28 2026</span></p>
-                    <h3 class="project__name">lorem-dashboard/</h3>
-                    <p class="project__desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod tempor.</p>
-                    <ul class="tags" aria-label="Teknologi">
-                      <li class="tag">React</li><li class="tag">Tailwind</li><li class="tag">REST API</li>
+                    <p class="project__meta"><span>drwxr-xr-x</span><span>Nov 2025 - Feb 2026</span></p>
+                    <h3 class="project__name">teaching-factory/</h3>
+                    <p class="project__desc">Frontend for a project-management database system built for a real client: assigns project managers and team members. Part of the frontend team.</p>
+                    <p class="comment"># internal project: source code and demo can't be published</p>
+                    <ul class="tags" aria-label="Technology">
+                      <li class="tag">internal</li><li class="tag">React</li><li class="tag">Vite</li><li class="tag">Tailwind</li>
                     </ul>
                   </div>
                 </article>
@@ -77,13 +103,12 @@
 
               <li>
                 <article class="project">
-                  <img class="thumb" src="images/project-2.svg" alt="Cuplikan layar proyek ipsum-cli" width="640" height="360" loading="lazy" />
                   <div class="project__body">
-                    <p class="project__meta"><span>drwxr-xr-x</span><span>Okt 14 2026</span></p>
-                    <h3 class="project__name">ipsum-cli/</h3>
-                    <p class="project__desc">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p>
-                    <ul class="tags" aria-label="Teknologi">
-                      <li class="tag">Node.js</li><li class="tag">TypeScript</li>
+                    <p class="project__meta"><span>drwxr-xr-x</span><span>Nov - Dec 2025</span></p>
+                    <h3 class="project__name"><a href="https://inventaris-umkm.raihankr.my.id/login" target="_blank" rel="noopener noreferrer">faststock/</a></h3>
+                    <p class="project__desc">Logistics inventory web app for small businesses (UMKM), built in a team of 6. Led the frontend team; built the dashboard and two other pages, and handled API data fetching.</p>
+                    <ul class="tags" aria-label="Technology">
+                      <li class="tag">React</li><li class="tag">Vite</li><li class="tag">Tailwind</li><li class="tag">REST API</li>
                     </ul>
                   </div>
                 </article>
@@ -91,31 +116,47 @@
 
               <li>
                 <article class="project">
-                  <img class="thumb" src="images/project-3.svg" alt="Cuplikan layar proyek dolor-sensor-hub" width="640" height="360" loading="lazy" />
                   <div class="project__body">
-                    <p class="project__meta"><span>drwxr-xr-x</span><span>Sep 02 2026</span></p>
-                    <h3 class="project__name">dolor-sensor-hub/</h3>
-                    <p class="project__desc">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p>
-                    <ul class="tags" aria-label="Teknologi">
-                      <li class="tag">ESP32</li><li class="tag">MQTT</li><li class="tag">C++</li>
+                    <p class="project__meta"><span>drwxr-xr-x</span><span>Oct - Nov 2024</span></p>
+                    <h3 class="project__name"><a href="https://librastudio.itch.io/lost-in-fear" target="_blank" rel="noopener noreferrer">lost-in-fear/</a></h3>
+                    <p class="project__desc">Pixel-art horror game about a courier who enters an old house, made with 2 friends. Handled the story concept, level mapping, pre-game UI/UX, and some assets.</p>
+                    <ul class="tags" aria-label="Technology">
+                      <li class="tag">GDScript</li><li class="tag">Game Design</li><li class="tag">UI/UX</li>
                     </ul>
                   </div>
                 </article>
               </li>
 
               <li>
-                <article class="project">
-                  <img class="thumb" src="images/project-4.svg" alt="Cuplikan layar proyek amet-notes" width="640" height="360" loading="lazy" />
+                <article class="project" style="opacity:.65">
                   <div class="project__body">
-                    <p class="project__meta"><span>drwxr-xr-x</span><span>Agu 19 2026</span></p>
-                    <h3 class="project__name">amet-notes/</h3>
-                    <p class="project__desc">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia.</p>
-                    <ul class="tags" aria-label="Teknologi">
-                      <li class="tag">Python</li><li class="tag">SQLite</li>
+                    <p class="project__meta"><span>drwxr-xr-x</span><span>coming soon...</span></p>
+                    <h3 class="project__name">coming soon.../</h3>
+                    <p class="project__desc">*******************</p>
+                    <ul class="tags" aria-label="Status">
+                      <li class="tag">coming soon</li>
                     </ul>
                   </div>
                 </article>
               </li>
+
+            </ul>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <!-- 3b. Roadmap -->
+        <section id="roadmap" aria-labelledby="roadmap-h">
+          <h2 id="roadmap-h" class="prompt">
+            <span class="prompt__sym">~$</span>
+            <span class="typed" data-text="cat roadmap.txt"></span>
+          </h2>
+
+          <div class="reveal">
+            <p class="comment" style="margin-top:1rem"># currently exploring / planned</p>
+            <ul class="tags" aria-label="Roadmap topics">
+              <li class="tag">networking</li><li class="tag">web3</li><li class="tag">cybersecurity</li><li class="tag">rust</li>
             </ul>
           </div>
         </section>
@@ -134,8 +175,9 @@
               <span class="contact__key">github</span><span class="contact__val">github.com/nabiru7</span></a></li>
             <li><a class="contact__link" href="https://linkedin.com/in/iurie-nabiil" target="_blank" rel="noopener noreferrer">
               <span class="contact__key">linkedin</span><span class="contact__val">linkedin.com/in/iurie-nabiil</span></a></li>
-            <li><a class="contact__link" href="mailto:hello@example.com">
-              <span class="contact__key">email</span><span class="contact__val">-</span></a></li>
+            <!-- Replace with your email address or remove this line. -->
+            <li><a class="contact__link" href="mailto: -">
+              <span class="contact__key">email</span><span class="contact__val"> - </span></a></li>
           </ul>
         </section>
 
@@ -143,86 +185,17 @@
       </div>
     </div>
 
-    <p class="footer">&copy; 2026 Lorem Ipsum. Dibuat dengan HTML dan CSS.</p>
+    <p class="footer">&copy; 2026 Nabiru. Built with HTML and CSS :D.</p>
   </main>
 
-  <script>
-    // 1. Update waktu Last login secara realtime (tiap 1 detik)
-    (function () {
-      var el = document.getElementById('last-login');
-      if (!el) return;
-
-      var days = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-      var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-
-      function renderLoginTime() {
-        var now = new Date();
-        var dayName = days[now.getDay()];
-        var monthName = months[now.getMonth()];
-        var dayNum = now.getDate();
-        var dateSep = dayNum < 10 ? '  ' : ' ';
-        var hours = String(now.getHours()).padStart(2, '0');
-        var minutes = String(now.getMinutes()).padStart(2, '0');
-        var seconds = String(now.getSeconds()).padStart(2, '0');
-
-        el.textContent =
-          '# Last login: ' +
-          dayName + ' ' +
-          monthName +
-          dateSep +
-          dayNum + ' ' +
-          hours + ':' +
-          minutes + ':' +
-          seconds +
-          ' on ttys001';
-      }
-
-      renderLoginTime();
-      setInterval(renderLoginTime, 1000);
-    })();
-
-    // 2. Ketik tiap perintah, lalu munculkan outputnya. Kursor pindah mengikuti.
-    (function () {
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var typed = [].slice.call(document.querySelectorAll('.typed'));
-      var cursor = document.querySelector('.cursor');
-      var endPrompt = document.getElementById('end-prompt');
-
-      function finish() {
-        endPrompt.classList.add('on');
-        endPrompt.appendChild(cursor);
-      }
-
-      if (reduce) {
-        document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('on'); });
-        typed.forEach(function (el) { el.textContent = el.dataset.text; });
-        finish();
-        return;
-      }
-
-      typed.forEach(function (el) { el.textContent = ''; });
-
-      function typeOne(el, done) {
-        var text = el.dataset.text, i = 0;
-        el.after(cursor);
-        (function step() {
-          el.textContent = text.slice(0, ++i);
-          if (i < text.length) setTimeout(step, 45 + Math.random() * 35);
-          else setTimeout(done, 250);
-        })();
-      }
-
-      var idx = 0;
-      (function next() {
-        if (idx >= typed.length) { finish(); return; }
-        var el = typed[idx++];
-        typeOne(el, function () {
-          var out = el.closest('section').querySelector('.reveal');
-          if (out) out.classList.add('on');
-          setTimeout(next, 200);
-        });
-      })();
-    })();
-  </script>
+  <div class="pet-widget">
+    <p class="pet-message" id="pet-message" aria-live="polite" hidden></p>
+    <button class="pet" type="button" aria-label="Say hello to the floating pet" aria-describedby="pet-message">
+      <span class="pet__face" aria-hidden="true">
+        <span class="pet__eyes"></span>
+        <span class="pet__mouth"></span>
+      </span>
+    </button>
+  </div>
 </body>
 </html>

@@ -1,0 +1,34 @@
+/* ---------- Responsive layout ---------- */
+@media (max-width: 39.999rem) {
+  .page { padding: 0; }
+  .window {
+    min-height: 100vh;
+    min-height: 100svh;
+    border-radius: 0;
+  }
+}
+
+@media (min-width: 40rem) {
+  body { font-size: 0.95rem; }
+  .page { padding: 3rem 1.5rem; }
+  .screen { padding: 2rem; }
+
+  .hero { grid-template-columns: auto 1fr; gap: 1.75rem; align-items: start; margin-top: 1.25rem; }
+  .avatar { width: 144px; height: 144px; }
+  .hero__name { font-size: 2.25rem; }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor { animation: none; opacity: 1; }
+  .js .reveal, .js .reveal.on { opacity: 1; transform: none; transition: none; }
+  .js .projects .project { opacity: 1; transform: none; animation: none; }
+  .project,
+  .project:hover,
+  .project:focus-within { box-shadow: none; translate: none; transition: none; }
+  .tag { transition: none; }
+  .pet,
+  .pet:hover,
+  .pet:focus-visible { animation: none; scale: none; transition: none; }
+  html { scroll-behavior: auto; }
+}

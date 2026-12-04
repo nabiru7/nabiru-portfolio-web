@@ -1,0 +1,39 @@
+/* ---------- Layout & terminal window ---------- */
+.page { max-width: 80rem; margin: 0 auto; padding: 1.5rem 0.75rem; }
+
+.window {
+  border: 1px solid var(--panel);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: rgba(40, 42, 58, 0.4);
+}
+
+.titlebar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  background: var(--panel);
+}
+.titlebar__dots { display: flex; gap: 0.4rem; }
+.titlebar__dots span { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); }
+.titlebar__dots span:last-child { background: var(--accent); }
+.titlebar__title {
+  flex: 1;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.8rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.titlebar__spacer { width: 42px; }
+
+.screen {
+  display: grid;
+  gap: var(--gap);
+  padding: 1.5rem 1rem;
+  background: var(--canvas);
+}
+
+.divider { border: 0; border-top: 1px dashed rgba(115, 95, 50, 0.6); margin: 0; }
