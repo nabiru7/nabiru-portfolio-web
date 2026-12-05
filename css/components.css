@@ -122,25 +122,46 @@
 }
 
 /* ---------- Contact & footer ---------- */
-.contact { display: grid; gap: 0.25rem; margin-top: 1rem; }
-
-.contact__link {
+.contact {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 0.75rem;
-  padding: 0.4rem 0.75rem;
-  border-radius: 4px;
-  color: var(--accent);
-  transition: background-color 0.15s ease, color 0.15s ease;
+  align-items: flex-start;
+  gap: 0.5rem 1.75rem;
+  min-width: 0;
+  margin-top: 1rem;
 }
-.contact__key { flex: 0 0 5rem; color: var(--muted); transition: color 0.15s ease; }
-.contact__val { overflow-wrap: anywhere; }
+.contact > li { flex: 0 1 16rem; min-width: 0; }
+#contact { min-width: 0; }
 
-.contact__link:hover,
-.contact__link:focus-visible { background: var(--accent); color: var(--canvas); }
+.contact__link {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 2.5rem;
+  padding: 0.25rem 0;
+  transition: color 0.15s ease;
+}
+.contact__icon {
+  display: grid;
+  width: 1.5rem;
+  aspect-ratio: 1;
+  place-items: center;
+  color: var(--accent);
+  transition: color 0.15s ease;
+}
+.contact__icon svg { width: 1.2rem; height: 1.2rem; fill: currentColor; }
+.contact__icon svg.contact__icon-mail { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.contact__text { display: grid; min-width: 0; gap: 0.05rem; }
+.contact__key { color: var(--accent); font-size: 0.8rem; font-weight: 700; }
+.contact__val { overflow-wrap: anywhere; color: rgba(232, 226, 212, 0.78); font-size: 0.75rem; }
+
 .contact__link:hover .contact__key,
-.contact__link:focus-visible .contact__key { color: var(--canvas); }
+.contact__link:focus-visible .contact__key,
+.contact__link:hover .contact__icon,
+.contact__link:focus-visible .contact__icon { color: var(--ink); }
+.contact__link:hover .contact__val,
+.contact__link:focus-visible .contact__val { color: var(--ink); }
 
 .footer { margin-top: 1rem; text-align: center; color: var(--muted); font-size: 0.75rem; }
 

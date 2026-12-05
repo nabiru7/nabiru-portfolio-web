@@ -26,6 +26,9 @@
   .project,
   .project:hover,
   .project:focus-within { box-shadow: none; translate: none; transition: none; }
+  .contact__link,
+  .contact__link:hover,
+  .contact__link:focus-visible { translate: none; transition: none; }
   .tag { transition: none; }
   .pet,
   .pet:hover,
