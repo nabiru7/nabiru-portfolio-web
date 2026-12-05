@@ -89,14 +89,37 @@
 .project:focus-within .tag { border-color: var(--accent); color: var(--accent); }
 
 /* ---------- Stack ---------- */
+.stack-caption { margin-top: 1rem; }
 .stack-list {
   display: grid;
-  grid-template-columns: minmax(5.5rem, 7rem) minmax(0, 1fr);
-  gap: 0.4rem 1rem;
-  margin-top: 0.5rem;
+  grid-template-columns: minmax(5.5rem, 6.5rem) minmax(0, 1fr);
+  gap: 0.75rem 1rem;
+  margin-top: 0.75rem;
 }
-.stack-list dt { color: var(--accent); }
-.stack-list dd { color: rgba(232, 226, 212, 0.85); overflow-wrap: anywhere; }
+.stack-list dt {
+  align-self: start;
+  padding-top: 0.2rem;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.stack-list dd { min-width: 0; }
+.stack-tags { margin-top: 0; }
+.stack-tags,
+.roadmap-tags { gap: 0.4rem; }
+.stack-tags .tag,
+.roadmap-tags .tag {
+  padding: 0.2rem 0.6rem;
+  border-color: rgba(198, 151, 73, 0.6);
+  background: rgba(40, 42, 58, 0.55);
+  color: var(--ink);
+}
+.stack-tags .tag:hover,
+.roadmap-tags .tag:hover {
+  border-color: var(--accent);
+  background: rgba(198, 151, 73, 0.14);
+  color: var(--accent);
+}
 
 /* ---------- Contact & footer ---------- */
 .contact { display: grid; gap: 0.25rem; margin-top: 1rem; }
